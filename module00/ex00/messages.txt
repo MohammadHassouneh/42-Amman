@@ -1,0 +1,135 @@
+MESSAGE 1
+- Tool used:claude
+
+- Original prompt:write me an email for my boss
+_________________________________________________________________________________________
+- Result:
+
+Subject: Quick update
+
+Hi [Boss's name],
+
+I wanted to give you a quick update on [topic]. [One or two sentences on the current status.]
+
+Could we discuss [next step or open question] when you have a moment? I'm available [day/time options].
+
+Thanks,
+[Your name]
+______________________________________________________________________________________________
+- Improved prompt:
+
+write me an email for my boss Marek, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…)
+_______________________________________________________________________________________________
+- Result:
+
+Subject: Questions on the Magrathea move: dates, preparation and coverage
+
+Hi Marek,
+
+Following the announcement that Lumio is moving its headquarters to Magrathea, I'd like to understand how the move will work so I can plan my family's relocation and keep the AUBE launch on track.
+
+Could you confirm the following?
+
+Dates and times: the exact date and time of the move for the team, and the date by which we need to be out of Light City.
+Team preparation: what each of us needs to prepare, and by when (documents, equipment, handover of current projects).
+Coverage: what Lumio covers for the move (transport, relocation allowance, temporary housing, and support for family members).
+AUBE launch: how the move affects the Bazar Betelgeuse launch planned in 6 weeks, and whether any tasks should be reassigned before we leave.
+
+Could we set up a 30-minute meeting this week to go through this? I'm available [day/time options].
+
+Thank you,
+[Your name]
+Project Manager, Lumio
+
+- What made the difference:
+
+in original prompt the ai give me simple email and not professional but in improved prompt he write exactly what email in need with good Drafting
+
+_______________________________________________________________________________________
+MESSAGE 2
+
+- Tool used:claude 
+
+- Original prompt:dinner idea
+_________________________________________________________________________________________________
+- Result:
+
+Here's a quick dinner for 4 that works between moving boxes:
+
+Lemon garlic chicken with rice and steamed vegetables
+
+Time: about 25 minutes
+Ingredients: chicken thighs or breasts, rice, frozen mixed vegetables, lemon, garlic, olive oil, salt, pepper
+Steps:
+Start the rice in a pot with 2 cups of water per cup of rice. Bring to a boil, then cover and simmer on low for 15 minutes.
+Season the chicken with salt, pepper, minced garlic, and lemon juice. Pan-fry in olive oil for 5 to 6 minutes per side until cooked through (165°F / 74°C inside).
+Steam or microwave the frozen vegetables for 5 minutes.
+Serve with lemon wedges on the side.
+
+Sam's dinner (in 3 days): Skip any pesto, nut-based sauces, or store-bought breads and spreads, since they often contain nuts. This recipe is nut-free as long as you check the labels on the seasonings.
+______________________________________________________________________________________________
+- Improved prompt:
+
+a meal for your household of 4, including 2 children, quick to make between two moving boxes
+______________________________________________________________________________________________
+- Result:
+
+Here's a meal for 4, including your two kids, that you can make between moving boxes:
+
+Chicken and vegetable quesadillas
+
+Time: about 15 minutes
+Ingredients: flour tortillas, shredded cheese, cooked chicken or canned beans, frozen peppers and onions, a little oil, salt, paprika
+Steps:
+Warm a pan over medium heat with a little oil. Sauté the frozen peppers and onions for 5 minutes, then add the chicken or beans and a pinch of salt and paprika.
+Lay a tortilla in the pan, spread the filling and cheese on half of it, then fold it over.
+Cook 2 to 3 minutes per side until golden and the cheese melts.
+Cut into wedges and serve with yogurt or salsa.
+
+Why it works for moving week: one pan, few ingredients, and the kids can help assemble their own.
+
+Sam's dinner (in 3 days): this recipe is nut-free as long as the tortillas, cheese, and seasonings don't contain nut ingredients. Check labels, since some seasoning blends and spreads contain nuts.
+______________________________________________________________________________________________
+
+- What made the difference:
+
+in improved prompt he gave me best suitable dinner that easy to make and not time consuming the ai understand my situation.
+________________________________________________________________________________________
+MESSAGE 3
+
+- Tool used:claude
+
+- Original prompt:explain pensions
+__________________________________________________________________________________________________________
+- Result:
+
+A pension is money you receive regularly after you stop working, usually when you retire.
+
+The simple version (for a 9-year-old):
+While people work, they save a small part of their pay into a special fund. When they get old and stop working, the fund pays them money every month, so they can still buy food and pay for their home.
+
+The basic parts:
+
+Contributions: the money paid in during working years, often shared between the worker and the employer.
+Retirement age: the age when payments start. This is set by law or by the pension scheme.
+Benefit: the monthly amount received. It depends on how much was paid in and for how long.
+
+Types of pension:
+
+State pension: paid by the government, funded by taxes or contributions.
+Workplace pension: set up by an employer, often with matching contributions.
+Private pension: saved by the person on their own, for example through a bank or insurance company.
+_____________________________________________________________________________________________________________
+- Improved prompt:
+
+explain them simply to your 9-year-old, who is asking you why their grandmother
+doesn't work any more.
+_____________________________________________________________________________________________________________-
+- Result:
+
+"When people work for a long time, they save some of their money in a special box that grows slowly. When a person gets older and has worked for many years, they can stop going to work, and the box helps pay for food, rent, and things they need every month. Grandma has worked hard for a long time, so now she gets to rest, and her monthly money comes from the savings she built up."
+
+- What made the difference:
+
+the prompt gives the AI the child's age, the real question, the length, and the tone, so the answer is something you can say out loud without changes.
