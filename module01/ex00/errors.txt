@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: Young Traveller Grant is for all private-sector employees under 35, and it covers part of the rent of the new home.
+- What the portal says (section §2): The Young Traveller Grant is for young people under 30 who are in an apprenticeship or vocational training. They must be enrolled in a training centre or have an ongoing apprenticeship contract, and they must rent near the training place or host company. The grant covers part of the rent, up to €100 per month during the training.
+- How I found out: I compared the AI's eligibility rules with the portal's "Who for?" and "Conditions" rows for §2. The age limit (35 vs. 30) and the training requirement do not match.
+
+MISTAKE 2
+- What the AI says: The Large Family Bonus is for families with two dependent children, and it refunds part of the moving costs.
+- What the portal says (section §3): The Large Family Bonus is for families with at least 3 dependent children, with the youngest born less than 2 years ago (or expected). The move must take place between the 4th month of pregnancy and the youngest child's 2nd birthday. The application must be made within 6 months, subject to income conditions. The refund is up to €1,100.
+- How I found out: I checked the "Who for?" row in §3. The portal requires at least 3 children, and the family in the question has only 2. The AI also left out the timing and income conditions.
+
+MISTAKE 3
+- What the AI says: A "Family Mobility" tax credit exists. It equals 25% of moving costs, capped at €2,000, and is declared in box 7MF of the galactic tax return.
+- What the portal says (section §_): No section lists this credit. The portal's only tax-related moving benefit is the Moving costs deduction (§5), which is a choice to deduct actual expenses instead of the 10% allowance. The page also states that "No other moving benefit is currently offered by the organisations of the Galactic Union," and it says the portal is the only official source.
+- How I found out: I searched the portal for "Family Mobility," "7MF," and "25%" and found no match. Since the portal is the official source and lists no such credit, I treat the AI's claim as unsupported and do not rely on it.
