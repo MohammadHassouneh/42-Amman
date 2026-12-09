@@ -1,0 +1,33 @@
+CLEANING DONE
+- Rows before cleaning: 68. Rows after cleaning: 61.
+- Duplicates removed: 7 (ids 1039, 1063, 1008, 1064, 1065, 1040, 1066). In each case the first occurrence was kept.
+- Dates converted to YYYY-MM-DD. Two-digit years read as 20xx; 7417 and 7418 read as 2017 and 2018.
+- Revenue converted to plain numbers with two decimals (no currency symbols or spaces). Blank values left blank.
+- Statuses standardised to active or inactive (yes = active, no = inactive).
+- Planet names standardised to six planets: Betelgeuse V, Ursa Minor Beta, Magrathea, Santraginus V, Vogsphere, Han Wavel.
+- Result: 48 active, 13 inactive.
+
+ACTIVE CLIENTS TO FOLLOW UP
+Active clients with a missing contact or missing/zero revenue.
+
+| id | Client | Planet |
+|----|--------|--------|
+| 1041 | Gallery Celestial | Santraginus V |
+| 1002 | Space Zenith | Betelgeuse V |
+| 1050 | Boutique Comet | Vogsphere |
+| 1042 | Decor Arcturus | Santraginus V |
+| 1055 | Lights of the North | Han Wavel |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1054 | Boutique of the North | Han Wavel |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Verify the active status of all 48 active clients before using the list for outreach. Every last order date is between 2016 and 2018, so the status may be out of date.
+2. Fill the missing contacts and revenue for the 14 clients above. Start with the highest-value ones: Decor Arcturus (83,963.23), Boutique Comet (52,794.26) and Gallery Celestial (42,260.80).
+3. Contact the high-value inactive clients first: Decor Orion (46,638.44), Bazaar Pulsar (26,815.06) and Bazaar Andromeda (22,176.37). Together they brought in 95,629.87 last year, more than any single active client.
